@@ -1,13 +1,12 @@
-
 <!-- ANIMATED HEADER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Buruklynn&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20Builder%20%7C%20Problem%20Solver&descAlignY=55&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=140&section=header&text=Buruklynn&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Developer%20%7C%20Builder%20%7C%20Problem%20Solver&descAlignY=65&descSize=15" width="100%"/>
 
 <br/>
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Buruklynn+%F0%9F%91%8B;I+build+things+for+the+web+%F0%9F%8C%90;Exploring+AI+%26+automation+%F0%9F%A4%96;Turning+ideas+into+working+products+%E2%9A%A1" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Hey%2C+I'm+Buruklynn+%F0%9F%91%8B;I+build+for+the+web+%F0%9F%8C%90;Exploring+AI+%26+automation+%F0%9F%A4%96;Turning+ideas+into+products+%E2%9A%A1;Ideas+are+easy+%E2%80%94+building+is+the+fun+part+%F0%9F%94%A8" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -19,19 +18,14 @@
 
 ---
 
-## 👨‍💻 A little about me
+## 👨‍💻 About Me
 
-I'm a developer who enjoys taking an idea and figuring out how to bring it to life.
+Developer who turns ideas into working products. I learn by building, breaking, fixing, and trying again — because there's always something new to learn.
 
-Most of my time goes into building websites, experimenting with automation, and exploring how AI can make everyday work easier. I like learning by building, breaking things, fixing them, and trying again.
-
-- 🌐 Interested in full-stack web development.
-- 🤖 Exploring AI automation, LLMs and intelligent agents.
-- ⚙️ Building workflows with tools like n8n.
-- 🔍 Interested in content research, SEO and digital growth.
-- 💡 Always looking for interesting problems worth solving.
-
-I don't claim to know everything. There's always something new to learn, and that's what keeps development interesting.
+- 🌐 Full-stack web development
+- 🤖 AI automation, LLMs & intelligent agents
+- ⚙️ Workflows with n8n
+- 🔍 Content research, SEO & digital growth
 
 ---
 
@@ -51,17 +45,19 @@ I don't claim to know everything. There's always something new to learn, and tha
 
 ---
 
-## 🚀 What I'm working towards
+## 🚀 What I'm Working Towards
 
-- 🤖 Getting better at building AI-powered tools and agents.
-- 🏗️ Understanding scalable backend systems.
-- 🌍 Creating useful web applications.
-- 📈 Learning more about SEO and content marketing.
-- 🔗 Connecting different tools through automation.
+<div align="center">
+
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=15&duration=2500&pause=800&color=9B59B6&center=true&vCenter=true&width=600&lines=Building+AI-powered+tools+%26+agents+%F0%9F%A4%96;Understanding+scalable+backends+%F0%9F%8F%97%EF%B8%8F;Creating+useful+web+apps+%F0%9F%8C%8D;Learning+SEO+%26+content+marketing+%F0%9F%93%88;Connecting+tools+through+automation+%F0%9F%94%97" alt="Goals Typing SVG" />
+</a>
+
+</div>
 
 ---
 
-## 📊 My GitHub Activity
+## 📊 GitHub Activity
 
 <div align="center">
 
@@ -77,11 +73,9 @@ I don't claim to know everything. There's always something new to learn, and tha
 
 ---
 
-## 🤝 Let's build something
+## 🤝 Let's Build Something
 
-I'm always interested in connecting with developers, creators, and people working on interesting ideas.
-
-Whether it's a web project, an automation idea, or an open-source collaboration, feel free to reach out.
+Always open to connecting with developers, creators, and people working on interesting ideas — web projects, automation, or open-source collaboration. Reach out anytime.
 
 <div align="center">
 
@@ -97,19 +91,19 @@ Whether it's a web project, an automation idea, or an open-source collaboration,
 
 ---
 
-## ⚡ Beyond the code
+## ⚡ Beyond the Code
 
-- 🎵 Busy Signal is always a good listen.
-- 🏋️ Working on getting stronger and staying consistent in the gym.
-- 💻 Building websites, freelancing and growing a content marketing business.
-- ☕ Probably thinking about another project to build.
+- 🎵 Busy Signal on repeat
+- 🏋️ Gym — staying consistent
+- 💻 Freelancing & content marketing
+- ☕ Always thinking about the next project
 
 ---
 
 <div align="center">
 
-### "Ideas are easy. Building them is the fun part."
+### *"Ideas are easy. Building them is the fun part."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
 
 </div>
