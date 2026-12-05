@@ -1,8 +1,7 @@
 <!-- ═══════════════════════════════════════════════════════════════
      BURUKLYNN // FUTURE-PROTOCOL PROFILE  v2099
-     Drop-in GitHub README kit — portal hero, HUD framing,
-     robot reveal, capability chips, metrics strip, section system.
-     Requires: assets/hero-robot.svg  (SVG provided at bottom)
+     Portal hero · doors open · robot emerges · HUD framing
+     Images pulled from public CDNs — no local assets required.
      ═══════════════════════════════════════════════════════════════ -->
 
 <div align="center">
@@ -10,8 +9,85 @@
 <!-- ─────────── HUD FRAME : TOP ─────────── -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000308,40:04101f,100:061a2e&height=22&section=header" width="100%"/>
 
-<!-- ─────────── PORTAL HERO (doors open → robot emerges) ─────────── -->
-<img src="./assets/hero-robot.svg" width="100%" alt="Portal opens — entity detected: Buruklynn"/>
+<!-- ─────────── PORTAL HERO (door-open overlay + robot reveal) ─────────── -->
+<div align="center">
+  <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=1600&q=80"
+       width="100%" alt="deep space portal"/>
+</div>
+
+<!-- overlay doors + robot drawn in SVG on top of the photo -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="100%" style="margin-top:-420px;position:relative;z-index:2;display:block">
+  <defs>
+    <radialGradient id="core" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="1"/>
+      <stop offset="60%" stop-color="#0077FF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#000308" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="doorL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0a2540"/>
+      <stop offset="100%" stop-color="#02101d"/>
+    </linearGradient>
+    <linearGradient id="doorR" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0%" stop-color="#0a2540"/>
+      <stop offset="100%" stop-color="#02101d"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+
+  <!-- starfield overlay -->
+  <g fill="#4DD8F0" opacity="0.5">
+    <circle cx="120" cy="60" r="1.4"/><circle cx="300" cy="120" r="1"/><circle cx="880" cy="70" r="1.6"/>
+    <circle cx="1050" cy="160" r="1"/><circle cx="180" cy="330" r="1.2"/><circle cx="990" cy="330" r="1.3"/>
+  </g>
+
+  <!-- portal glow -->
+  <circle cx="600" cy="210" r="180" fill="url(#core)" opacity="0">
+    <animate attributeName="opacity" from="0" to="0.9" dur="1.2s" begin="0.4s" fill="freeze"/>
+  </circle>
+
+  <!-- ROBOT : pop-out reveal -->
+  <g opacity="0" filter="url(#glow)">
+    <animate attributeName="opacity" from="0" to="1" dur="1.4s" begin="1.1s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="0 40" to="0 0" dur="1.6s" begin="1.1s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/>
+    <rect x="560" y="120" width="80" height="70" rx="14" fill="#0e3a5c" stroke="#00F0FF" stroke-width="2"/>
+    <rect x="578" y="145" width="16" height="8" rx="3" fill="#00F0FF">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="606" y="145" width="16" height="8" rx="3" fill="#00F0FF">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.4s" begin="0.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="545" y="195" width="110" height="120" rx="16" fill="#081f33" stroke="#0077FF" stroke-width="2"/>
+    <circle cx="600" cy="250" r="14" fill="#00F0FF" opacity="0.9">
+      <animate attributeName="r" values="14;17;14" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="515" y="200" width="22" height="90" rx="10" fill="#0a2540" stroke="#0077FF"/>
+    <rect x="663" y="200" width="22" height="90" rx="10" fill="#0a2540" stroke="#0077FF"/>
+  </g>
+
+  <!-- LEFT DOOR : slides open -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-620 0" dur="1.6s" begin="0.2s" fill="freeze" calcMode="spline" keySplines="0.65 0 0.35 1"/>
+    <rect x="0" y="0" width="600" height="420" fill="url(#doorL)"/>
+    <rect x="560" y="0" width="6" height="420" fill="#00F0FF" opacity="0.8" filter="url(#glow)"/>
+    <line x1="120" y1="40" x2="120" y2="380" stroke="#0e3a5c" stroke-width="1" opacity="0.5"/>
+    <line x1="400" y1="40" x2="400" y2="380" stroke="#0e3a5c" stroke-width="1" opacity="0.5"/>
+  </g>
+
+  <!-- RIGHT DOOR : slides open -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="620 0" dur="1.6s" begin="0.2s" fill="freeze" calcMode="spline" keySplines="0.65 0 0.35 1"/>
+    <rect x="600" y="0" width="600" height="420" fill="url(#doorR)"/>
+    <rect x="634" y="0" width="6" height="420" fill="#00F0FF" opacity="0.8" filter="url(#glow)"/>
+    <line x1="800" y1="40" x2="800" y2="380" stroke="#0e3a5c" stroke-width="1" opacity="0.5"/>
+    <line x1="1080" y1="40" x2="1080" y2="380" stroke="#0e3a5c" stroke-width="1" opacity="0.5"/>
+  </g>
+
+  <!-- HUD caption -->
+  <text x="600" y="395" text-anchor="middle" font-family="monospace" font-size="13" fill="#4DD8F0" opacity="0">
+    [ ENTITY DETECTED :: BURUKLYNN // ACCESS GRANTED ]
+    <animate attributeName="opacity" from="0" to="0.9" dur="1s" begin="2s" fill="freeze"/>
+  </text>
+</svg>
 
 <!-- ─────────── SIGNAL DIVIDER ─────────── -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000308,50:00C2FF,100:000308&height=70&section=footer&reversal=true&animation=fadeIn" width="100%"/>
@@ -56,10 +132,8 @@
 <br/>
 
 <!-- ═══════════════════════════════════════════════════════════════
-     SECTION SYSTEM — reuse this block for every section
+     SECTION : CORE SYSTEMS
      ═══════════════════════════════════════════════════════════════ -->
-
-<!-- ─────────── // SECTION : CORE SYSTEMS ─────────── -->
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000308,50:00C2FF,100:000308&height=3&section=header" width="80%"/>
 <h3><code>// CORE_SYSTEMS</code></h3>
@@ -78,11 +152,22 @@
 
 <br/>
 
-<!-- ─────────── // SECTION : AI & AUTOMATION ─────────── -->
+<!-- ═══════════════════════════════════════════════════════════════
+     SECTION : AI & AUTOMATION  (internet images — Unsplash CDN)
+     ═══════════════════════════════════════════════════════════════ -->
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000308,50:0077FF,100:000308&height=3&section=header" width="80%"/>
 <h3><code>// AI_&_AUTOMATION</code></h3>
 </div>
+
+<p align="center">
+  <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=360&q=80"
+       width="31%" height="160" style="border-radius:10px;border:1px solid #0077FF;object-fit:cover" alt="neural network"/>
+  <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=360&q=80"
+       width="31%" height="160" style="border-radius:10px;border:1px solid #0077FF;object-fit:cover" alt="AI robot"/>
+  <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=360&q=80"
+       width="31%" height="160" style="border-radius:10px;border:1px solid #0077FF;object-fit:cover" alt="circuit board"/>
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/OpenAI-000308?style=flat-square&labelColor=000308&logo=openai&logoColor=00F0FF"/>
@@ -94,7 +179,9 @@
 
 <br/>
 
-<!-- ─────────── // SECTION : TELEMETRY (GitHub stats) ─────────── -->
+<!-- ═══════════════════════════════════════════════════════════════
+     SECTION : TELEMETRY
+     ═══════════════════════════════════════════════════════════════ -->
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000308,50:4DD8F0,100:000308&height=3&section=header" width="80%"/>
 <h3><code>// TELEMETRY</code></h3>
@@ -111,7 +198,9 @@
 
 <br/>
 
-<!-- ─────────── // SECTION : CONNECT ─────────── -->
+<!-- ═══════════════════════════════════════════════════════════════
+     SECTION : OPEN CHANNEL
+     ═══════════════════════════════════════════════════════════════ -->
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000308,50:00C2FF,100:000308&height=3&section=header" width="80%"/>
 <h3><code>// OPEN_CHANNEL</code></h3>
