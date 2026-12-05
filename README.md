@@ -1,17 +1,25 @@
 <!-- ═══════════ BURUKLYNN // HOLO-HUD v2099 ═══════════ -->
 <div align="center">
 
-<!-- HERO: photo-backed holographic banner -->
-<img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=80"
-     width="100%" height="220" style="object-fit:cover;border-radius:14px;border:1px solid #0077FF" alt="orbit"/>
+<!-- HERO: photo + gradient scrim + text on top -->
+<div style="position:relative;width:100%;height:240px;border-radius:14px;overflow:hidden;border:1px solid #0077FF">
+  <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=80"
+       style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover" alt="orbit"/>
+  <div style="position:absolute;top:0;left:0;width:100%;height:100%;
+              background:linear-gradient(180deg,rgba(0,3,8,.25) 0%,rgba(0,3,8,.75) 60%,#000308 100%)"></div>
+  <div style="position:absolute;top:0;left:0;width:100%;height:100%;display:flex;flex-direction:column;
+              align-items:center;justify-content:center;font-family:monospace">
+    <div style="font-size:44px;letter-spacing:8px;color:#E8FBFF;text-shadow:0 0 18px #00F0FF">BURUKLYNN</div>
+    <div style="font-size:11px;letter-spacing:4px;color:#4DD8F0;margin-top:8px">
+      DIGITAL ENGINEERING · AI SYSTEMS · PRODUCT BUILDING
+    </div>
+    <div style="font-size:10px;letter-spacing:2px;color:#00F0FF;margin-top:14px;opacity:.8">
+      [ SYSTEM ONLINE ]
+    </div>
+  </div>
+</div>
 
-<br/><br/>
-
-<!-- IDENTITY -->
-<h1>BURUKLYNN</h1>
-<sub><code>DIGITAL ENGINEERING · AI SYSTEMS · PRODUCT BUILDING</code></sub>
-
-<br/><br/>
+<br/>
 
 <!-- LIVE TERMINAL -->
 <a href="https://git.io/typing-svg">
