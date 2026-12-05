@@ -1,12 +1,12 @@
 <!-- ANIMATED HEADER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=140&section=header&text=Buruklynn&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Developer%20%7C%20Builder%20%7C%20Problem%20Solver&descAlignY=65&descSize=15" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=130&section=header&text=Buruklynn&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Developer%20%7C%20Builder%20%7C%20Problem%20Solver&descAlignY=65&descSize=14" width="100%"/>
 
 <br/>
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Hey%2C+I'm+Buruklynn+%F0%9F%91%8B;I+build+for+the+web+%F0%9F%8C%90;Exploring+AI+%26+automation+%F0%9F%A4%96;Turning+ideas+into+products+%E2%9A%A1;Ideas+are+easy+%E2%80%94+building+is+the+fun+part+%F0%9F%94%A8" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=520&lines=Hey%2C+I'm+Buruklynn+%F0%9F%91%8B;I+build+for+the+web+%F0%9F%8C%90;Exploring+AI+%26+automation+%F0%9F%A4%96;Ideas+are+easy+%E2%80%94+building+is+fun+%F0%9F%94%A8" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -20,12 +20,12 @@
 
 ## 👨‍💻 About Me
 
-Developer who turns ideas into working products. I learn by building, breaking, fixing, and trying again — because there's always something new to learn.
+Developer turning ideas into working products. I learn by building, breaking, and fixing — because there's always more to learn.
 
-- 🌐 Full-stack web development
-- 🤖 AI automation, LLMs & intelligent agents
-- ⚙️ Workflows with n8n
-- 🔍 Content research, SEO & digital growth
+- 🌐 Full-stack web
+- 🤖 AI automation & agents
+- ⚙️ n8n workflows
+- 🔍 SEO & content growth
 
 ---
 
@@ -45,13 +45,11 @@ Developer who turns ideas into working products. I learn by building, breaking, 
 
 ---
 
-## 🚀 What I'm Working Towards
+## 🚀 What I'm Building Towards
 
 <div align="center">
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=15&duration=2500&pause=800&color=9B59B6&center=true&vCenter=true&width=600&lines=Building+AI-powered+tools+%26+agents+%F0%9F%A4%96;Understanding+scalable+backends+%F0%9F%8F%97%EF%B8%8F;Creating+useful+web+apps+%F0%9F%8C%8D;Learning+SEO+%26+content+marketing+%F0%9F%93%88;Connecting+tools+through+automation+%F0%9F%94%97" alt="Goals Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=14&duration=2200&pause=700&color=9B59B6&center=true&vCenter=true&width=580&lines=AI-powered+tools+%F0%9F%A4%96;Scalable+backends+%F0%9F%8F%97%EF%B8%8F;Useful+web+apps+%F0%9F%8C%8D;SEO+%26+content+marketing+%F0%9F%93%88;Automation+that+connects+tools+%F0%9F%94%97" alt="Goals" />
 
 </div>
 
@@ -75,7 +73,7 @@ Developer who turns ideas into working products. I learn by building, breaking, 
 
 ## 🤝 Let's Build Something
 
-Always open to connecting with developers, creators, and people working on interesting ideas — web projects, automation, or open-source collaboration. Reach out anytime.
+Open to web projects, automation ideas, and open-source collaboration. Reach out anytime.
 
 <div align="center">
 
@@ -104,6 +102,6 @@ Always open to connecting with developers, creators, and people working on inter
 
 ### *"Ideas are easy. Building them is the fun part."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=90&section=footer" width="100%"/>
 
 </div>
